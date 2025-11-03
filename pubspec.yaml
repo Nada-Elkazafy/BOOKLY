@@ -1,0 +1,127 @@
+name: books_app
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - images/iconbook3.jpg
+    - images/login.jpg
+    - images/sign.jpg
+    - images/التنين-الأخير.webp
+    - images/سلسلة-ممالك-السماء-1-خازن-بابليون.webp
+    - images/الخادمة.webp
+    - images/آلهة-صغيرة-جريحة.webp
+    - images/فنون-التهكير-الذهـني-رحلة-داخل-العقل-البشري.webp
+    - images/قربان-آل-يونس.webp
+    - images/آرلا.webp
+    - images/كش-ملك-2-الثالوث.webp
+    - images/كش-ملك-3-السامري.webp
+    - images/علاقة-ثنائية-الأبعاد.webp
+    - images/عودة-القمر-الأسود-ليليث.webp
+    - images/الاهتمام-مبيطلبش.webp
+    - images/أنا-وطفلي-والنوم-الهادئ.webp
+    - images/استمتع-كل-يوم.webp
+    - images/لولا-المنازل-الفاصلة.webp
+    - images/لعنة-روينة.webp
+    - images/بلاد-الفانيليا.webp
+    - images/واحة-اليعقوب.webp
+    - images/pride-and-prejudice-5-53666-250x375-webp.webp
+    - images/jane-eyre-5-53667-250x375-webp.webp
+    - images/moby-dick-the-whale-53662-250x375-webp.webp
+    - images/gone-with-the-wind-3-53659-250x375-webp.webp
+    - images/animal-farm-8-53651-250x375-webp.webp
+    - images/71g2ednj0JL.jpg
+    - images/rule-of-wolves-50278-250x375-webp.webp
+    - images/emma-5-53664-250x375-webp.webp
+    - images/malice-50020-250x375-webp.webp
+    - images/liars-beach-50268-250x375-webp.webp
+    - images/101memories101lessons-48882-250x375-webp.webp
+    - images/night-angel-nemesis-49978-250x375-webp.webp
+    - images/once-upon-a-dream-a-twisted-tale-46665-250x375-webp.webp
+    - images/as-old-as-time-a-twisted-tale-46662-250x375-webp.webp
+    - images/tales-from-the-cafe-44747-250x375-webp.webp
+    - images/the-last-don-44310-250x375-webp.webp
+    - images/reflection-a-twisted-tale-43916-250x375-webp.webp
+    - images/part-of-your-world-a-twisted-tale-43917-250x375-webp.webp
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
